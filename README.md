@@ -1,16 +1,10 @@
-<div align="center">
-
 # Hey there! <img src="https://user-images.githubusercontent.com/54871373/218266461-db91e064-5ffd-4976-afa1-8d6f679464cc.gif" width="30">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=939393&size=38&center=true&vCenter=true&width=1000&lines=My+name+is+Eduardo+Dalla+Torre;but+you+can+call+me+Du;Full-Stack+Developer;Welcome+to+my+profile!)](https://git.io/typing-svg)
-
-</div>
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=939393&size=38&left=true&vCenter=true&width=1000&lines=My+name+is+Eduardo+Dalla+Torre;but+you+can+call+me+Du;Full-Stack+Developer;Welcome+to+my+profile!)](https://git.io/typing-svg)
 
 ---
 
 ## 🔗 Connect With Me
-
-<div align="center">
 
 [<img src="https://img.shields.io/badge/Portfolio-0665d2?style=for-the-badge&logoColor=white" />](https://edudallatorre.vercel.app/)
 [<img src="https://img.shields.io/badge/LinkedIn-0665d2?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/edudallatorre/)
@@ -19,8 +13,6 @@
 [<img src="https://img.shields.io/badge/Discord-0665d2?style=for-the-badge&logo=discord&logoColor=white" />](https://discord.com/invite/EkYecEfjdN)
 [<img src="https://img.shields.io/badge/Buy_Me_A_Coffee-0665d2?style=for-the-badge&logo=buymeacoffee&logoColor=white" />](https://www.buymeacoffee.com/edudallatorre/)
 [<img src="https://img.shields.io/badge/YouTube-0665d2?style=for-the-badge&logo=youtube&logoColor=white" />](https://www.youtube.com/@edudallatorre) -->
-
-</div>
 
 ---
 
@@ -92,10 +84,4 @@ passion: Building connections and sharing knowledge
 
 ---
 
-<div align="center">
-
 ### Thanks for visiting! Let's connect and build something amazing together!
-
-<img src="https://user-images.githubusercontent.com/54871373/218266461-db91e064-5ffd-4976-afa1-8d6f679464cc.gif" width="25">
-
-</div>
