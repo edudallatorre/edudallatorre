@@ -1,0 +1,5 @@
+requests==2.32.3
+beautifulsoup4==4.12.3
+Pillow==12.1.1
+fonttools==4.55.3
+numpy==1.26.4
