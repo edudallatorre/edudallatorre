@@ -39,6 +39,9 @@ BRIGHTNESS = 1.0
 GAMMA = 0.9           # >1 brightens mids -> face lands in sparser chars
 SHARPEN = False
 WHITE_FLOOR = 0.92    # luminance above this is forced to blank (space)
+# thicken dark line work (min filter, px) before downsampling -- fine engraving
+# hatching otherwise averages out to near-white and the face goes blank.
+LINE_THICKEN = int(os.environ.get("LINE_THICKEN", 5))
 
 PAD = 20
 TITLEBAR_H = 30
@@ -61,6 +64,8 @@ STAGGER = ROW_DUR       # == ROW_DUR -> a single cursor sweeping down
 
 # ---- 1. sample the image into a COLS x ROWS grayscale grid ----------------
 im = Image.open(SRC).convert("L")               # grayscale
+if LINE_THICKEN > 1:
+    im = im.filter(ImageFilter.MinFilter(LINE_THICKEN | 1))
 if SHARPEN:
     im = im.filter(ImageFilter.UnsharpMask(radius=2, percent=140, threshold=2))
 im = ImageEnhance.Brightness(im).enhance(BRIGHTNESS)
